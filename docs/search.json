@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research & Presentations",
+    "section": "",
+    "text": "Min, J. G., Smith, M., Englehart, M. S., Riha, G. M., Palm, C. E., Orr, L. O., Pathak, M., & Thompson, S. J. (2026). The Golden Hour is elusive in rural trauma: A 10-year analysis from a Level I trauma center in Montana. The American Journal of Emergency Medicine. DOI Link"
+  },
+  {
+    "objectID": "research.html#peer-reviewed-publications",
+    "href": "research.html#peer-reviewed-publications",
+    "title": "Research & Presentations",
+    "section": "",
+    "text": "Min, J. G., Smith, M., Englehart, M. S., Riha, G. M., Palm, C. E., Orr, L. O., Pathak, M., & Thompson, S. J. (2026). The Golden Hour is elusive in rural trauma: A 10-year analysis from a Level I trauma center in Montana. The American Journal of Emergency Medicine. DOI Link"
+  },
+  {
+    "objectID": "research.html#current-research-projects",
+    "href": "research.html#current-research-projects",
+    "title": "Research & Presentations",
+    "section": "Current Research Projects",
+    "text": "Current Research Projects\n\nDiscriminant Adaptive Undersampling via Support Vector Machines (SVM) (with Dr. Qin Wang): Developing a novel resampling method to improve classification accuracy on severely imbalanced datasets."
+  },
+  {
+    "objectID": "research.html#selected-presentations",
+    "href": "research.html#selected-presentations",
+    "title": "Research & Presentations",
+    "section": "Selected Presentations",
+    "text": "Selected Presentations\n\nCulverhouse Analytics Summit (Fall 2026, Tuscaloosa, AL) – “Discriminant Adaptive Undersampling via Support Vector Machines (SVM)” (Poster Presentation)\nJoint Statistical Meetings (JSM) (August 2026, Boston, MA) – “Logistic Regression Analysis of Predictors for Heart Disease” (Poster Presentation)\nJoint Mathematics Meetings (JMM) (January 2025, Seattle, WA) – “Identifying the Factors Affecting the Survival of Trauma Patients Using Logistic Regression Analysis” (Oral Presentation)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Maggie Smith",
+    "section": "",
+    "text": "I am a second-year Ph.D. student in Applied Statistics at The University of Alabama.\nMy research bridges statistical theory and real-world applications, focusing on imbalanced data classification and regression modeling. Alongside my research, I serve as a Graduate Teaching Assistant for upper-level and graduate statistics courses.\n\nEducation\n\nPh.D. in Applied Statistics | The University of Alabama (Expected May 2029)\nB.Sc. in Mathematics, Minor in Applied Statistics | Murray State University (May 2025)"
+  },
+  {
+    "objectID": "CV.html",
+    "href": "CV.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download Full CV (PDF)"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Code & Statistical Projects",
+    "section": "",
+    "text": "Below are selected statistical computing projects and simulation studies written in R and LaTeX.\n\n1. Imbalanced Classification Simulation Benchmark (R)\n\nOverview: Simulation framework comparing standard resampling methods (SMOTE, Random Undersampling) against SVM-based discriminant adaptive undersampling across varying imbalance ratios.\nTools: R (e1071, tidyverse, pROC)\nCode: Repository link coming soon (manuscript in preparation)\n\n\n\n2. Cardiovascular Disease Logistic Regression Analysis (R)\n\nOverview: Predictive modeling and variable selection evaluating clinical risk factors for heart disease, presented as a poster at JSM 2026.\nTools: R, LaTeX"
+  }
+]

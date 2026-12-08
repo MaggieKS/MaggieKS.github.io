@@ -1,0 +1,27 @@
+---
+title: "Maggie Smith"
+about:
+  template: trestles
+  image: 333_UA_PHD_Headshot_2025.jpg
+  image-width: 15em
+  image-shape: rounded
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/maggiesmith123
+    - icon: github
+      text: GitHub
+      href: https://github.com/MaggieKS
+    - icon: envelope
+      text: Email
+      href: mailto:maggiekeismith@outlook.com
+---
+
+I am a second-year Ph.D. student in Applied Statistics at **The University of Alabama**.
+
+My research bridges statistical theory and real-world applications, focusing on **imbalanced data classification** and **regression modeling**. Alongside my research, I serve as a Graduate Teaching Assistant for upper-level and graduate statistics courses.
+
+### Education
+
+- **Ph.D. in Applied Statistics** \| The University of Alabama *(Expected May 2029)*
+- **B.Sc. in Mathematics, Minor in Applied Statistics** \| Murray State University *(May 2025)*

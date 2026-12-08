@@ -1,0 +1,9 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Download Full CV (PDF)](Maggie_Smith_CV.pdf){.btn .btn-primary}
+
+<iframe src="Maggie_Smith_CV.pdf" width="100%" height="800px">
+
+</iframe>

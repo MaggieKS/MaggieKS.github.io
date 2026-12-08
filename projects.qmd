@@ -1,0 +1,16 @@
+---
+title: "Code & Statistical Projects"
+---
+
+Below are selected statistical computing projects and simulation studies written in **R** and **LaTeX**.
+
+### 1. Imbalanced Classification Simulation Benchmark (R)
+
+- **Overview:** Simulation framework comparing standard resampling methods (SMOTE, Random Undersampling) against SVM-based discriminant adaptive undersampling across varying imbalance ratios.
+- **Tools:** R (`e1071`, `tidyverse`, `pROC`)
+- **Code:** *Repository link coming soon (manuscript in preparation)*
+
+### 2. Cardiovascular Disease Logistic Regression Analysis (R)
+
+- **Overview:** Predictive modeling and variable selection evaluating clinical risk factors for heart disease, presented as a poster at JSM 2026.
+- **Tools:** R, LaTeX

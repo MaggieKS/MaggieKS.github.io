@@ -1,0 +1,17 @@
+---
+title: "Research & Presentations"
+---
+
+## Peer-Reviewed Publications
+
+- Min, J. G., **Smith, M.**, Englehart, M. S., Riha, G. M., Palm, C. E., Orr, L. O., Pathak, M., & Thompson, S. J. (2026). The Golden Hour is elusive in rural trauma: A 10-year analysis from a Level I trauma center in Montana. *The American Journal of Emergency Medicine*. [DOI Link](https://doi.org/10.1016/j.ajem.2026.01.053)
+
+## Current Research Projects
+
+- **Discriminant Adaptive Undersampling via Support Vector Machines (SVM)** *(with Dr. Qin Wang)*: Developing a novel resampling method to improve classification accuracy on severely imbalanced datasets.
+
+## Selected Presentations
+
+- **Culverhouse Analytics Summit** (Fall 2026, Tuscaloosa, AL) – *"Discriminant Adaptive Undersampling via Support Vector Machines (SVM)"* (Poster Presentation)
+- **Joint Statistical Meetings (JSM)** (August 2026, Boston, MA) – *"Logistic Regression Analysis of Predictors for Heart Disease"* (Poster Presentation)
+- **Joint Mathematics Meetings (JMM)** (January 2025, Seattle, WA) – *"Identifying the Factors Affecting the Survival of Trauma Patients Using Logistic Regression Analysis"* (Oral Presentation)

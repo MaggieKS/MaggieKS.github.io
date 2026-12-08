@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Maggie Smith"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research & Talks
+      - href: projects.qmd
+        text: Code & Projects
+      - href: CV.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/MaggieKS
+      - icon: linkedin
+        href: https://www.linkedin.com/in/maggiesmith123
+      - icon: envelope
+        href: mailto:maggiekeismith@outlook.com
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
